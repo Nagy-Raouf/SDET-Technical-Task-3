@@ -29,8 +29,7 @@ describe("Search Functionality Test", function () {
     browser.assert.textContains(
       searchResultPage.elements.searchKeyword,
       data.searchKeyword.toUpperCase(),
-      data.sucessMessage,
-      data.failMessage
+      "PASS: The search keyword is displayed correctly"
     );
 
     searchResultPage.waitForElementVisible("@productList", 5000, "All the products are visible");

@@ -1,5 +1,3 @@
 {
-  "searchKeyword": "dress",
-  "sucessMessage": "PASS: The search keyword is displayed correctly",
-  "failMessage": "FAIL: The search keyword is not displayed correctly."
+  "searchKeyword": "dress"
 }
